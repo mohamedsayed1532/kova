@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kova — Private messaging for Android</title>
-  <meta name="description" content="Download Kova for Android. End-to-end encrypted direct chats, groups, voice notes, and private notes to yourself.">
+  <meta name="description" content="Download Kova for Android. Private direct chats, groups, voice notes, and a quiet space to message yourself.">
   <link rel="icon" type="image/png" href="assets/kova-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,8 +19,8 @@
         <span class="brand-name">Kova</span>
       </a>
       <nav class="site-nav" aria-label="Primary navigation">
-        <a href="#encryption" data-i18n="nav_security">Security</a>
-        <a href="#experience" data-i18n="nav_features">Features</a>
+        <a href="#privacy" data-i18n="nav_privacy">Privacy</a>
+        <a href="#features" data-i18n="nav_features">Features</a>
         <a href="#themes" data-i18n="nav_themes">Themes</a>
         <a href="#install" data-i18n="nav_install">Install</a>
       </nav>
@@ -45,7 +45,7 @@
       <div class="container hero-grid">
         <div class="hero-copy reveal">
           <h1 data-i18n="hero_title">Private messaging built to feel calm on Android</h1>
-          <p class="lead" data-i18n="hero_subtitle">Direct chats, groups, voice notes, and a space to message yourself. Every conversation stays encrypted with keys generated on your device.</p>
+          <p class="lead" data-i18n="hero_subtitle">Direct chats, groups, voice notes, and a quiet space to message yourself. Every conversation stays end-to-end encrypted.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" id="hero-download" href="https://github.com/mohamedsayed1532/kova/releases/latest/download/Kova.apk">
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -62,7 +62,7 @@
             <span class="meta-sep" aria-hidden="true">/</span>
             <span class="meta-item bidi-ltr" data-i18n="hero_os">Android 7.1+</span>
             <span class="meta-sep" aria-hidden="true">/</span>
-            <span class="meta-item mono" id="hero-size">68 MB APK</span>
+            <span class="meta-item mono" id="hero-size">67.7 MB</span>
           </div>
         </div>
 
@@ -88,10 +88,10 @@
             <div class="phone-messages" id="demo-messages" aria-live="polite">
               <div class="demo-divider" data-i18n="demo_today">Today 9:41 AM</div>
               <div class="bubble bubble-in">
-                <span data-i18n="demo_msg_1">Keys stay inside Android Keystore on this phone</span>
+                <span data-i18n="demo_msg_1">Save notes, voice memos, and photos privately</span>
               </div>
               <div class="bubble bubble-out" id="tapback-target">
-                <span data-i18n="demo_msg_2">Tap a message below to react or send a note</span>
+                <span data-i18n="demo_msg_2">Tap a reaction below or try sending a message</span>
                 <span class="reaction-chip" id="demo-reaction" hidden>👍</span>
               </div>
             </div>
@@ -118,116 +118,81 @@
       </div>
     </section>
 
-    <section class="section" id="encryption">
+    <section class="section" id="privacy">
       <div class="container">
         <div class="section-head reveal">
-          <h2 data-i18n="sec_title">Encryption stays out of your way</h2>
-          <p data-i18n="sec_desc">Each account creates its own key pair on the device. Messages are encrypted before leaving your phone, and you can compare contact keys with a QR code inside chat details.</p>
+          <h2 data-i18n="sec_title">Private by default</h2>
+          <p data-i18n="sec_desc">Messages are encrypted on your device before they are sent, and people can reach you by username without seeing your phone number or email.</p>
         </div>
-        <div class="feature-rows reveal">
-          <div class="feature-row">
-            <div class="feature-icon">
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"></path>
-                <path d="m9 12 2 2 4-4"></path>
-              </svg>
-            </div>
-            <div class="feature-body">
-              <h3 data-i18n="sec_1_title">On-device keys</h3>
-              <p data-i18n="sec_1_desc">Generated with ECDH-P256 and encrypted with AES-256-GCM before Firestore stores the ciphertext.</p>
-            </div>
+
+        <div class="open-list reveal">
+          <div class="open-row">
+            <h3 data-i18n="sec_1_title">End-to-end encrypted</h3>
+            <p data-i18n="sec_1_desc">Direct chats, groups, photos, and voice notes stay readable only to the people in the conversation.</p>
           </div>
-          <div class="feature-row">
-            <div class="feature-icon">
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect width="5" height="5" x="3" y="3" rx="1"></rect>
-                <rect width="5" height="5" x="16" y="3" rx="1"></rect>
-                <rect width="5" height="5" x="3" y="16" rx="1"></rect>
-                <path d="M21 16h-3a2 2 0 0 0-2 2v3"></path>
-                <path d="M21 21v.01"></path>
-                <path d="M12 7v3a2 2 0 0 1-2 2H7"></path>
-                <path d="M3 12h.01"></path>
-                <path d="M12 3h.01"></path>
-                <path d="M12 16v.01"></path>
-                <path d="M16 12h1"></path>
-                <path d="M21 12v.01"></path>
-                <path d="M12 21v-1"></path>
-              </svg>
-            </div>
-            <div class="feature-body">
-              <h3 data-i18n="sec_2_title">QR key verification</h3>
-              <p data-i18n="sec_2_desc">Open any conversation profile to inspect the contact key fingerprint and scan or copy it directly.</p>
-            </div>
+          <div class="open-row">
+            <h3 data-i18n="sec_2_title">Simple verification</h3>
+            <p data-i18n="sec_2_desc">Open any conversation profile to verify the contact key with a QR code anytime.</p>
           </div>
-          <div class="feature-row">
-            <div class="feature-icon">
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
-                <circle cx="12" cy="7" r="4"></circle>
-              </svg>
+          <div class="open-row">
+            <h3 data-i18n="sec_3_title">You control your account</h3>
+            <p data-i18n="sec_3_desc">Delete your account from Profile whenever you want to remove your username, phone link, and saved keys.</p>
+          </div>
+        </div>
+
+        <div class="privacy-panel reveal">
+          <div class="privacy-col">
+            <h3 data-i18n="priv_title">What people see in search</h3>
+            <p data-i18n="priv_desc">Each account links at most one phone number. Finding someone by username never reveals their contact details.</p>
+          </div>
+          <div class="privacy-table" role="table" aria-label="Visibility comparison">
+            <div class="pt-row pt-head" role="row">
+              <span role="columnheader" data-i18n="priv_field">Detail</span>
+              <span role="columnheader" data-i18n="priv_visible">In search</span>
             </div>
-            <div class="feature-body">
-              <h3 data-i18n="sec_3_title">Full account removal</h3>
-              <p data-i18n="sec_3_desc">Delete your account from Profile at any time to release your username, phone reservation, and local keys.</p>
+            <div class="pt-row" role="row">
+              <span role="cell" data-i18n="priv_name">Display name</span>
+              <span role="cell" class="status-yes" data-i18n="priv_yes">Visible</span>
+            </div>
+            <div class="pt-row" role="row">
+              <span role="cell" class="bidi-ltr" data-i18n="priv_username">@username</span>
+              <span role="cell" class="status-yes" data-i18n="priv_yes">Visible</span>
+            </div>
+            <div class="pt-row" role="row">
+              <span role="cell" data-i18n="priv_phone">Phone number</span>
+              <span role="cell" class="status-no" data-i18n="priv_hidden">Hidden</span>
+            </div>
+            <div class="pt-row" role="row">
+              <span role="cell" data-i18n="priv_email">Email address</span>
+              <span role="cell" class="status-no" data-i18n="priv_hidden">Hidden</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="experience">
+    <section class="section" id="features">
       <div class="container split-section">
         <div class="section-head reveal">
-          <h2 data-i18n="exp_title">Built for everyday threads</h2>
-          <p data-i18n="exp_desc">Everything needed for daily messaging without crowded menus or noisy banners.</p>
+          <h2 data-i18n="exp_title">Made for everyday conversations</h2>
+          <p data-i18n="exp_desc">The essentials you expect in a modern messenger, without crowded menus.</p>
         </div>
         <div class="spec-grid reveal">
           <div class="spec-item">
             <h3 data-i18n="exp_1_title">Direct, groups, and self-chat</h3>
-            <p data-i18n="exp_1_desc">Pin favorite threads at the top, mute alerts per chat, and keep private notes in Message Yourself.</p>
+            <p data-i18n="exp_1_desc">Pin favorite chats at the top, mute alerts per thread, and keep private notes in Message Yourself.</p>
           </div>
           <div class="spec-item">
-            <h3 data-i18n="exp_2_title">Press-and-hold actions</h3>
-            <p data-i18n="exp_2_desc">Long-press a message to react, reply, star, copy, edit, or delete right where the bubble sits.</p>
+            <h3 data-i18n="exp_2_title">Quick message actions</h3>
+            <p data-i18n="exp_2_desc">Press and hold any message to react, reply, star, copy, edit, or delete right in place.</p>
           </div>
           <div class="spec-item">
             <h3 data-i18n="exp_3_title">Voice, camera, and files</h3>
-            <p data-i18n="exp_3_desc">Record voice notes, capture directly from the camera, dictate voice-to-text, or share documents up to 20 MB.</p>
+            <p data-i18n="exp_3_desc">Send voice notes, take photos directly, dictate text with voice, or share files up to 20 MB.</p>
           </div>
           <div class="spec-item">
             <h3 data-i18n="exp_4_title">Emoji, stickers, and avatars</h3>
-            <p data-i18n="exp_4_desc">Browse categorized Apple Color Emoji, send stickers, upload your own photo, or generate a custom avatar.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="privacy">
-      <div class="container privacy-panel reveal">
-        <div class="privacy-col">
-          <h2 data-i18n="priv_title">Find people by username without exposing details</h2>
-          <p data-i18n="priv_desc">Phone numbers are normalized to E.164 and reserved once per account. When someone finds you by @username, they only see your display name and handle.</p>
-        </div>
-        <div class="privacy-table" role="table" aria-label="Visibility comparison">
-          <div class="pt-row pt-head" role="row">
-            <span role="columnheader" data-i18n="priv_field">Field</span>
-            <span role="columnheader" data-i18n="priv_visible">Shown in search</span>
-          </div>
-          <div class="pt-row" role="row">
-            <span role="cell" data-i18n="priv_name">Display name</span>
-            <span role="cell" class="status-yes" data-i18n="priv_yes">Visible</span>
-          </div>
-          <div class="pt-row" role="row">
-            <span role="cell" class="bidi-ltr" data-i18n="priv_username">@username</span>
-            <span role="cell" class="status-yes" data-i18n="priv_yes">Visible</span>
-          </div>
-          <div class="pt-row" role="row">
-            <span role="cell" data-i18n="priv_phone">Phone number</span>
-            <span role="cell" class="status-no" data-i18n="priv_hidden">Hidden</span>
-          </div>
-          <div class="pt-row" role="row">
-            <span role="cell" data-i18n="priv_email">Email address</span>
-            <span role="cell" class="status-no" data-i18n="priv_hidden">Hidden</span>
+            <p data-i18n="exp_4_desc">Browse categorized emoji and stickers, upload your own photo, or pick a custom avatar.</p>
           </div>
         </div>
       </div>
@@ -237,10 +202,10 @@
       <div class="container theme-showcase">
         <div class="section-head reveal">
           <h2 data-i18n="theme_title">Switch the mood of any conversation</h2>
-          <p data-i18n="theme_desc">Choose System, Light, or Dark across the whole app, and pick a distinct background for each chat.</p>
+          <p data-i18n="theme_desc">Choose System, Light, or Dark across the app, and set a different background per chat.</p>
         </div>
         <div class="theme-live-preview reveal" id="theme-preview-card" data-canvas="default" aria-live="polite">
-          <div class="bubble bubble-in"><span data-i18n="demo_msg_1">Keys stay inside Android Keystore on this phone</span></div>
+          <div class="bubble bubble-in"><span data-i18n="demo_msg_1">Save notes, voice memos, and photos privately</span></div>
           <div class="bubble bubble-out"><span data-i18n="theme_preview_msg">Looks calm in any lighting</span></div>
         </div>
         <div class="preset-row reveal" role="group" aria-label="Chat background presets">
@@ -272,59 +237,24 @@
       </div>
     </section>
 
-    <section class="section" id="specs">
-      <div class="container">
-        <div class="section-head reveal">
-          <h2 data-i18n="specs_title">App specifications</h2>
-          <p data-i18n="specs_desc">Key details directly from the Android release configuration.</p>
-        </div>
-        <div class="kv-list reveal">
-          <div class="kv-item">
-            <span class="kv-label" data-i18n="spec_package">Package ID</span>
-            <span class="kv-value mono">com.kova.chat</span>
-          </div>
-          <div class="kv-item">
-            <span class="kv-label" data-i18n="spec_android">Minimum Android</span>
-            <span class="kv-value mono">7.1 (API 25)</span>
-          </div>
-          <div class="kv-item">
-            <span class="kv-label" data-i18n="spec_target">Target SDK</span>
-            <span class="kv-value mono">Android 15 (API 35)</span>
-          </div>
-          <div class="kv-item">
-            <span class="kv-label" data-i18n="spec_ui">Interface</span>
-            <span class="kv-value bidi-ltr">Jetpack Compose · PrismalAGSL</span>
-          </div>
-          <div class="kv-item">
-            <span class="kv-label" data-i18n="spec_auth">Sign-in</span>
-            <span class="kv-value" data-i18n="spec_auth_val">Email OTP &amp; Google</span>
-          </div>
-          <div class="kv-item">
-            <span class="kv-label" data-i18n="spec_push">Notifications</span>
-            <span class="kv-value bidi-ltr">Firebase Cloud Messaging</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <section class="section" id="install">
       <div class="container">
         <div class="section-head reveal">
-          <h2 data-i18n="inst_title">Install on Android in three steps</h2>
-          <p data-i18n="inst_desc">Kova is distributed directly as an APK through GitHub Releases.</p>
+          <h2 data-i18n="inst_title">Install in three steps</h2>
+          <p data-i18n="inst_desc">Works on Android 7.1 or newer.</p>
         </div>
-        <div class="steps-grid reveal">
-          <div class="step-card">
-            <span class="step-title" data-i18n="inst_1_title">Download the APK</span>
-            <p data-i18n="inst_1_desc">Tap the Download button on this page to save the latest Kova release to your phone.</p>
+        <div class="open-list reveal">
+          <div class="open-row">
+            <h3 data-i18n="inst_1_title">Download the APK</h3>
+            <p data-i18n="inst_1_desc">Tap Download to save the latest Kova installer to your phone.</p>
           </div>
-          <div class="step-card">
-            <span class="step-title" data-i18n="inst_2_title">Allow installation</span>
-            <p data-i18n="inst_2_desc">Open the file from your notifications or Downloads folder and allow your browser to install it.</p>
+          <div class="open-row">
+            <h3 data-i18n="inst_2_title">Allow installation</h3>
+            <p data-i18n="inst_2_desc">Open the file from your Downloads folder and confirm installation.</p>
           </div>
-          <div class="step-card">
-            <span class="step-title" data-i18n="inst_3_title">Create your profile</span>
-            <p data-i18n="inst_3_desc">Sign in with Google or email verification, pick a unique @username, and start messaging.</p>
+          <div class="open-row">
+            <h3 data-i18n="inst_3_title">Create your profile</h3>
+            <p data-i18n="inst_3_desc">Sign in with Google or email verification, pick your username, and start chatting.</p>
           </div>
         </div>
       </div>
@@ -334,14 +264,14 @@
       <div class="container">
         <div class="release-card reveal">
           <div class="release-info">
-            <h2 data-i18n="rel_title">Latest release</h2>
-            <p id="release-summary" data-i18n="rel_desc">Download the current Android APK directly from GitHub Releases.</p>
+            <h2 data-i18n="rel_title">Get Kova for Android</h2>
+            <p data-i18n="rel_desc">Download the latest release directly to your device.</p>
             <div class="release-meta">
               <span class="mono" id="release-tag">v1.0.0</span>
               <span class="meta-sep" aria-hidden="true">/</span>
               <span id="release-date">Dec 28, 2026</span>
               <span class="meta-sep" aria-hidden="true">/</span>
-              <span class="mono" id="release-size">68 MB APK</span>
+              <span class="mono" id="release-size">67.7 MB</span>
             </div>
           </div>
           <div class="release-actions">
@@ -351,7 +281,7 @@
                 <path d="m7 10 5 5 5-5"></path>
                 <path d="M5 21h14"></path>
               </svg>
-              <span data-i18n="rel_cta">Download Kova.apk</span>
+              <span data-i18n="rel_cta">Download Kova</span>
             </a>
             <button type="button" class="btn btn-secondary" id="copy-link-btn" data-i18n="rel_copy">Copy link</button>
           </div>
@@ -367,8 +297,8 @@
         <span>Kova</span>
       </div>
       <div class="footer-links">
-        <a href="https://github.com/mohamedsayed1532/kova/releases" target="_blank" rel="noopener noreferrer" data-i18n="foot_releases">Releases</a>
-        <a href="#encryption" data-i18n="nav_security">Security</a>
+        <a href="#privacy" data-i18n="nav_privacy">Privacy</a>
+        <a href="#features" data-i18n="nav_features">Features</a>
         <a href="#install" data-i18n="nav_install">Install</a>
       </div>
     </div>
