@@ -48,7 +48,8 @@ const COPY = {
     priv_yes: "Visible",
     priv_hidden: "Hidden",
     theme_title: "Switch the mood of any conversation",
-    theme_desc: "Choose System, Light, or Dark across the whole app, and pick a distinct background for each chat. Try a preset below to update the preview above.",
+    theme_desc: "Choose System, Light, or Dark across the whole app, and pick a distinct background for each chat.",
+    theme_preview_msg: "Looks calm in any lighting",
     preset_classic: "Classic",
     preset_aurora: "Aurora",
     preset_ocean: "Ocean",
@@ -126,7 +127,8 @@ const COPY = {
     priv_yes: "ظاهر",
     priv_hidden: "مخفي",
     theme_title: "غيّر شكل أي محادثة",
-    theme_desc: "اختار System أو Light أو Dark للتطبيق كله، وخصّص خلفية مستقلة لكل شات. جرّب الخلفيات تحت وشوفها فوق.",
+    theme_desc: "اختار System أو Light أو Dark للتطبيق كله، وخصّص خلفية مستقلة لكل شات.",
+    theme_preview_msg: "شكل هادي ومريح في أي إضاءة",
     preset_classic: "كلاسيك",
     preset_aurora: "أورورا",
     preset_ocean: "محيط",
@@ -164,6 +166,7 @@ const root = document.documentElement;
 const themeBtn = document.getElementById("theme-toggle");
 const langBtn = document.getElementById("lang-toggle");
 const demoPhone = document.getElementById("demo-phone");
+const themePreviewCard = document.getElementById("theme-preview-card");
 const demoMessages = document.getElementById("demo-messages");
 const demoForm = document.getElementById("demo-form");
 const demoInput = document.getElementById("demo-input");
@@ -247,9 +250,9 @@ document.querySelectorAll(".preset-btn").forEach((btn) => {
   btn.addEventListener("click", () => {
     const preset = btn.getAttribute("data-preset");
     demoPhone.setAttribute("data-canvas", preset);
+    if (themePreviewCard) themePreviewCard.setAttribute("data-canvas", preset);
     document.querySelectorAll(".preset-btn").forEach((b) => b.classList.remove("is-active"));
     btn.classList.add("is-active");
-    demoPhone.scrollIntoView({ behavior: "smooth", block: "nearest" });
   });
 });
 
