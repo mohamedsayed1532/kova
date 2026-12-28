@@ -68,7 +68,11 @@
         </div>
 
         <div class="hero-visual reveal reveal-delay">
-          <div class="phone-frame" id="demo-phone" data-canvas="default">
+          <div class="hero-stage">
+            <div class="hero-ghost-phone" aria-hidden="true">
+              <img src="assets/screen-messages.webp" alt="" width="540" height="1116">
+            </div>
+            <div class="phone-frame" id="demo-phone" data-canvas="default">
             <div class="phone-notch" aria-hidden="true"></div>
             <div class="phone-header">
               <div class="phone-avatar" aria-hidden="true">
@@ -115,6 +119,7 @@
               </button>
             </form>
           </div>
+          </div>
         </div>
       </div>
     </section>
@@ -125,42 +130,52 @@
           <h2 data-i18n="scr_title">Inside Kova</h2>
           <p data-i18n="scr_desc">Clean screens built to keep conversations quiet and easy to scan.</p>
         </div>
-        <div class="mockup-track reveal">
-          <figure class="mockup-item">
-            <div class="mockup-device">
-              <div class="mockup-pill" aria-hidden="true"></div>
-              <img src="assets/screen-login.webp" alt="Kova sign in screen" width="540" height="1116" loading="lazy">
+
+        <div class="showcase-stage reveal">
+          <div class="fan-track">
+            <figure class="fan-item fan-left">
+              <div class="mockup-device">
+                <div class="mockup-pill" aria-hidden="true"></div>
+                <img src="assets/screen-login.webp" alt="Kova sign in screen" width="540" height="1116" loading="lazy">
+              </div>
+              <figcaption data-i18n="scr_login">Sign in</figcaption>
+            </figure>
+            <figure class="fan-item fan-center">
+              <div class="mockup-device">
+                <div class="mockup-pill" aria-hidden="true"></div>
+                <img src="assets/screen-messages.webp" alt="Kova messages list screen" width="540" height="1116" loading="lazy">
+              </div>
+              <figcaption data-i18n="scr_messages">Messages</figcaption>
+            </figure>
+            <figure class="fan-item fan-right">
+              <div class="mockup-device">
+                <div class="mockup-pill" aria-hidden="true"></div>
+                <img src="assets/screen-newchat.webp" alt="Kova new message screen" width="540" height="1116" loading="lazy">
+              </div>
+              <figcaption data-i18n="scr_newchat">New message</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="bento-showcase reveal">
+          <article class="bento-card">
+            <div class="bento-copy">
+              <h3 data-i18n="bento_set_title">Quiet controls that follow your theme</h3>
+              <p data-i18n="bento_set_desc">Switch between System, Light, and Dark, manage blocked users, and save mobile data on photos.</p>
             </div>
-            <figcaption data-i18n="scr_login">Sign in</figcaption>
-          </figure>
-          <figure class="mockup-item">
-            <div class="mockup-device">
-              <div class="mockup-pill" aria-hidden="true"></div>
-              <img src="assets/screen-messages.webp" alt="Kova messages list screen" width="540" height="1116" loading="lazy">
-            </div>
-            <figcaption data-i18n="scr_messages">Messages</figcaption>
-          </figure>
-          <figure class="mockup-item">
-            <div class="mockup-device">
-              <div class="mockup-pill" aria-hidden="true"></div>
-              <img src="assets/screen-newchat.webp" alt="Kova new message screen" width="540" height="1116" loading="lazy">
-            </div>
-            <figcaption data-i18n="scr_newchat">New message</figcaption>
-          </figure>
-          <figure class="mockup-item">
-            <div class="mockup-device">
-              <div class="mockup-pill" aria-hidden="true"></div>
+            <div class="bento-phone">
               <img src="assets/screen-settings.webp" alt="Kova settings screen" width="540" height="1116" loading="lazy">
             </div>
-            <figcaption data-i18n="scr_settings">Settings</figcaption>
-          </figure>
-          <figure class="mockup-item">
-            <div class="mockup-device">
-              <div class="mockup-pill" aria-hidden="true"></div>
+          </article>
+          <article class="bento-card">
+            <div class="bento-copy">
+              <h3 data-i18n="bento_prof_title">Your profile and encrypted key backup</h3>
+              <p data-i18n="bento_prof_desc">Claim a unique username, link one phone number, and back up your encryption key with a passphrase.</p>
+            </div>
+            <div class="bento-phone">
               <img src="assets/screen-profile.webp" alt="Kova profile and key backup screen" width="540" height="1116" loading="lazy">
             </div>
-            <figcaption data-i18n="scr_profile">Profile and backup</figcaption>
-          </figure>
+          </article>
         </div>
       </div>
     </section>
