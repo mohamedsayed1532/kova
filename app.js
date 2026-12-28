@@ -91,7 +91,7 @@ const COPY = {
     hero_subtitle: "محادثات فردية، جروبات، رسائل صوتية، ومساحة تكتب فيها لنفسك. كل محادثة مشفّرة بمفاتيح تتولّد على جهازك.",
     hero_cta: "تحميل لأندرويد",
     hero_secondary: "طريقة التثبيت",
-    hero_os: "أندرويد 7.1+",
+    hero_os: "Android 7.1+",
     demo_title: "راسل نفسك",
     demo_encrypted: "مشفّر",
     demo_today: "اليوم 9:41 ص",

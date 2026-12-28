@@ -49,10 +49,12 @@
 html {
   scroll-behavior: smooth;
   font-size: 16px;
+  overflow-x: clip;
 }
 
 body {
   margin: 0;
+  overflow-x: clip;
   background-color: var(--bg);
   color: var(--text);
   font-family: var(--font-sans);
@@ -288,6 +290,12 @@ input:focus-visible {
   gap: 64px;
 }
 
+.hero-copy,
+.hero-visual {
+  min-width: 0;
+  max-width: 100%;
+}
+
 .hero-copy h1 {
   margin: 0 0 20px;
   font-size: clamp(34px, 4.8vw, 56px);
@@ -358,6 +366,7 @@ input:focus-visible {
 
 .phone-frame {
   width: 100%;
+  min-width: 0;
   max-width: 344px;
   border-radius: 32px;
   border: 1px solid var(--border-strong);
@@ -513,7 +522,8 @@ input:focus-visible {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 6px;
+  gap: 4px;
+  min-width: 0;
   padding: 8px 10px;
   border-radius: 14px;
   background-color: rgba(255, 255, 255, 0.06);
@@ -551,6 +561,7 @@ input:focus-visible {
   display: flex;
   align-items: center;
   gap: 8px;
+  min-width: 0;
   padding: 8px 10px;
   border-radius: 16px;
   border: 1px solid rgba(255, 255, 255, 0.1);
@@ -1042,6 +1053,19 @@ input:focus-visible {
 
   .site-nav {
     display: none;
+  }
+
+  .phone-frame {
+    max-width: 100%;
+  }
+
+  .hero-copy h1 {
+    font-size: 32px;
+    max-width: 100%;
+  }
+
+  .header-inner {
+    gap: 10px;
   }
 
   .spec-grid,
