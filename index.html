@@ -5,7 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kova — Private messaging for Android</title>
   <meta name="description" content="Download Kova for Android. Private direct chats, groups, voice notes, and a quiet space to message yourself.">
+  <meta property="og:title" content="Kova — Private messaging for Android">
+  <meta property="og:description" content="Direct chats, groups, voice notes, and a quiet space to message yourself. End-to-end encrypted by default.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mohamedsayed1532.github.io/kova/">
+  <meta property="og:image" content="https://mohamedsayed1532.github.io/kova/assets/og-kova.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kova — Private messaging for Android">
+  <meta name="twitter:description" content="Private direct chats, groups, voice notes, and a quiet space to message yourself.">
+  <meta name="twitter:image" content="https://mohamedsayed1532.github.io/kova/assets/og-kova.jpg">
   <link rel="icon" type="image/png" href="assets/kova-icon.png">
+  <link rel="apple-touch-icon" href="assets/kova-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -36,15 +46,47 @@
             <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
           </svg>
         </button>
+        <button type="button" class="icon-btn menu-btn" id="menu-open" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16"></path>
+            <path d="M4 17h16"></path>
+          </svg>
+        </button>
         <a class="btn btn-primary btn-sm" id="header-download" href="https://github.com/mohamedsayed1532/kova/releases/latest/download/Kova.apk" data-i18n="nav_download">Download</a>
       </div>
     </div>
   </header>
 
+  <div class="drawer-scrim" id="drawer-scrim" hidden></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile menu" hidden>
+    <div class="drawer-head">
+      <span class="brand-name" data-i18n="menu_label">Menu</span>
+      <button type="button" class="icon-btn" id="menu-close" aria-label="Close menu">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg>
+      </button>
+    </div>
+    <nav class="drawer-nav">
+      <a href="#screens" data-i18n="nav_screens">Screens</a>
+      <a href="#privacy" data-i18n="nav_privacy">Privacy</a>
+      <a href="#features" data-i18n="nav_features">Features</a>
+      <a href="#themes" data-i18n="nav_themes">Themes</a>
+      <a href="#install" data-i18n="nav_install">Install</a>
+    </nav>
+    <a class="btn btn-primary drawer-cta" href="https://github.com/mohamedsayed1532/kova/releases/latest/download/Kova.apk" data-i18n="hero_cta">Download for Android</a>
+  </aside>
+
   <main id="top">
     <section class="hero">
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/hero-3d.webp" alt="" width="1600" height="900">
+        <div class="hero-media-fade"></div>
+      </div>
+
       <div class="container hero-grid">
-        <div class="hero-copy reveal">
+        <div class="hero-copy reveal is-visible">
           <h1 data-i18n="hero_title">Private messaging built to feel calm on Android</h1>
           <p class="lead" data-i18n="hero_subtitle">Direct chats, groups, voice notes, and a quiet space to message yourself. Every conversation stays end-to-end encrypted.</p>
           <div class="hero-actions">
@@ -56,69 +98,72 @@
               </svg>
               <span data-i18n="hero_cta">Download for Android</span>
             </a>
-            <a class="btn btn-quiet" href="#install" data-i18n="hero_secondary">How to install</a>
+            <a class="btn btn-quiet" href="#screens" data-i18n="hero_secondary">Explore screens</a>
           </div>
           <div class="hero-meta">
             <span class="meta-item"><span class="meta-dot" aria-hidden="true"></span><span class="mono" id="hero-version">v1.0.0</span></span>
             <span class="meta-sep" aria-hidden="true">/</span>
             <span class="meta-item bidi-ltr" data-i18n="hero_os">Android 7.1+</span>
             <span class="meta-sep" aria-hidden="true">/</span>
-            <span class="meta-item mono" id="hero-size">67.7 MB</span>
+            <span class="meta-item mono" id="hero-size">62 MB</span>
           </div>
         </div>
 
-        <div class="hero-visual reveal reveal-delay">
-          <div class="hero-stage">
-            <div class="hero-ghost-phone" aria-hidden="true">
-              <img src="assets/screen-messages.webp" alt="" width="540" height="1116">
-            </div>
+        <div class="hero-visual reveal is-visible">
+          <div class="hero-stage" id="hero-tilt">
             <div class="phone-frame" id="demo-phone" data-canvas="default">
-            <div class="phone-notch" aria-hidden="true"></div>
-            <div class="phone-header">
-              <div class="phone-avatar" aria-hidden="true">
-                <img src="assets/kova-icon.png" alt="" width="30" height="30">
+              <div class="phone-notch" aria-hidden="true"></div>
+              <div class="phone-header">
+                <div class="phone-avatar" aria-hidden="true">
+                  <img src="assets/kova-icon.png" alt="" width="30" height="30">
+                </div>
+                <div class="phone-title-wrap">
+                  <span class="phone-title" data-i18n="demo_title">Message Yourself</span>
+                  <span class="phone-status">
+                    <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect>
+                      <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                    </svg>
+                    <span data-i18n="demo_encrypted">Encrypted</span>
+                  </span>
+                </div>
               </div>
-              <div class="phone-title-wrap">
-                <span class="phone-title" data-i18n="demo_title">Message Yourself</span>
-                <span class="phone-status">
-                  <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect>
-                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+
+              <div class="workspace-tabs" role="tablist" aria-label="Workspace mode">
+                <button type="button" role="tab" aria-selected="true" class="ws-tab is-active" data-mode="chat" data-i18n="ws_chat">Chat</button>
+                <button type="button" role="tab" aria-selected="false" class="ws-tab" data-mode="voice" data-i18n="ws_voice">Voice</button>
+                <button type="button" role="tab" aria-selected="false" class="ws-tab" data-mode="note" data-i18n="ws_note">Note</button>
+              </div>
+
+              <div class="phone-messages" id="demo-messages" aria-live="polite">
+                <div class="demo-divider" data-i18n="demo_today">Today 9:41 AM</div>
+                <div class="bubble bubble-in">
+                  <span data-i18n="demo_msg_1">Save notes, voice memos, and photos privately</span>
+                </div>
+                <div class="bubble bubble-out" id="tapback-target">
+                  <span data-i18n="demo_msg_2">Tap a reaction below or try sending a message</span>
+                  <span class="reaction-chip" id="demo-reaction" hidden>👍</span>
+                </div>
+              </div>
+
+              <div class="demo-reactions" role="group" aria-label="Quick reactions">
+                <button type="button" class="react-btn" data-emoji="❤️">❤️</button>
+                <button type="button" class="react-btn" data-emoji="👍">👍</button>
+                <button type="button" class="react-btn" data-emoji="😂">😂</button>
+                <button type="button" class="react-btn" data-emoji="🔥">🔥</button>
+                <button type="button" class="react-btn" data-emoji="✅">✅</button>
+              </div>
+
+              <form class="phone-composer" id="demo-form">
+                <input type="text" id="demo-input" maxlength="120" autocomplete="off" placeholder="Message" data-i18n-placeholder="demo_placeholder">
+                <button type="submit" class="send-btn" aria-label="Send demo message">
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m12 19 0-14"></path>
+                    <path d="m5 12 7-7 7 7"></path>
                   </svg>
-                  <span data-i18n="demo_encrypted">Encrypted</span>
-                </span>
-              </div>
+                </button>
+              </form>
             </div>
-
-            <div class="phone-messages" id="demo-messages" aria-live="polite">
-              <div class="demo-divider" data-i18n="demo_today">Today 9:41 AM</div>
-              <div class="bubble bubble-in">
-                <span data-i18n="demo_msg_1">Save notes, voice memos, and photos privately</span>
-              </div>
-              <div class="bubble bubble-out" id="tapback-target">
-                <span data-i18n="demo_msg_2">Tap a reaction below or try sending a message</span>
-                <span class="reaction-chip" id="demo-reaction" hidden>👍</span>
-              </div>
-            </div>
-
-            <div class="demo-reactions" role="group" aria-label="Quick reactions">
-              <button type="button" class="react-btn" data-emoji="❤️">❤️</button>
-              <button type="button" class="react-btn" data-emoji="👍">👍</button>
-              <button type="button" class="react-btn" data-emoji="😂">😂</button>
-              <button type="button" class="react-btn" data-emoji="🔥">🔥</button>
-              <button type="button" class="react-btn" data-emoji="✅">✅</button>
-            </div>
-
-            <form class="phone-composer" id="demo-form">
-              <input type="text" id="demo-input" maxlength="120" autocomplete="off" placeholder="Message" data-i18n-placeholder="demo_placeholder">
-              <button type="submit" class="send-btn" aria-label="Send demo message">
-                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="m12 19 0-14"></path>
-                  <path d="m5 12 7-7 7 7"></path>
-                </svg>
-              </button>
-            </form>
-          </div>
           </div>
         </div>
       </div>
@@ -333,7 +378,7 @@
               <span class="meta-sep" aria-hidden="true">/</span>
               <span id="release-date">Dec 28, 2026</span>
               <span class="meta-sep" aria-hidden="true">/</span>
-              <span class="mono" id="release-size">67.7 MB</span>
+              <span class="mono" id="release-size">62 MB</span>
             </div>
           </div>
           <div class="release-actions">
@@ -359,6 +404,7 @@
         <span>Kova</span>
       </div>
       <div class="footer-links">
+        <a href="#screens" data-i18n="nav_screens">Screens</a>
         <a href="#privacy" data-i18n="nav_privacy">Privacy</a>
         <a href="#features" data-i18n="nav_features">Features</a>
         <a href="#install" data-i18n="nav_install">Install</a>
