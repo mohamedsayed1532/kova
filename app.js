@@ -3,7 +3,15 @@ const DEFAULT_APK_URL = "https://github.com/mohamedsayed1532/kova/releases/lates
 
 const COPY = {
   en: {
+    nav_screens: "Screens",
     nav_privacy: "Privacy",
+    scr_title: "Inside Kova",
+    scr_desc: "Clean screens built to keep conversations quiet and easy to scan.",
+    scr_login: "Sign in",
+    scr_messages: "Messages",
+    scr_newchat: "New message",
+    scr_settings: "Settings",
+    scr_profile: "Profile and backup",
     nav_features: "Features",
     nav_themes: "Themes",
     nav_install: "Install",
@@ -72,7 +80,15 @@ const COPY = {
     lang_switch: "عربي"
   },
   ar: {
+    nav_screens: "الشاشات",
     nav_privacy: "الخصوصية",
+    scr_title: "جوه Kova",
+    scr_desc: "شاشات هادية وواضحة عشان محادثاتك تفضل مريحة وسريعة",
+    scr_login: "تسجيل الدخول",
+    scr_messages: "الرسائل",
+    scr_newchat: "رسالة جديدة",
+    scr_settings: "الإعدادات",
+    scr_profile: "البروفايل والنسخ الاحتياطي",
     nav_features: "المزايا",
     nav_themes: "الخلفيات",
     nav_install: "التثبيت",
